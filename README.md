@@ -14,6 +14,13 @@ A BepInEx plugin that reworks **Cure Mode**: 25 fully reworked advisors, 14 glob
 
 Chinese instructions: see [README.zh-CN.md](README.zh-CN.md). · 中文说明见 [README.zh-CN.md](README.zh-CN.md)。
 
+## Steam community
+
+- Steam Guide (English): https://steamcommunity.com/sharedfiles/filedetails/?id=3866420507
+- Steam Guide (简体中文): https://steamcommunity.com/sharedfiles/filedetails/?id=3866391486
+- Steam discussion (English): https://steamcommunity.com/app/246620/discussions/0/694282118369383702/
+- Steam discussion (中文): https://steamcommunity.com/app/246620/discussions/0/694282118369383814/
+
 ---
 
 ## What it changes

@@ -12,6 +12,13 @@
 
 English README: [README.md](README.md)
 
+## Steam 社区
+
+- Steam 指南（简体中文）：https://steamcommunity.com/sharedfiles/filedetails/?id=3866391486
+- Steam 指南（English）：https://steamcommunity.com/sharedfiles/filedetails/?id=3866420507
+- Steam 讨论帖（中文）：https://steamcommunity.com/app/246620/discussions/0/694282118369383814/
+- Steam 讨论帖（English）：https://steamcommunity.com/app/246620/discussions/0/694282118369383702/
+
 ---
 
 ## 改动内容

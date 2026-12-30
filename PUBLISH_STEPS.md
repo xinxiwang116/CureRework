@@ -2,6 +2,8 @@
 
 这个文件夹里的东西都是给 GitHub 仓库 / Steam 发帖准备的，直接照下面做就行。
 
+> **状态（2026-12-30）：已全部发布。** GitHub 仓库：https://github.com/xinxiwang116/CureRework （Release v0.10.1 已上传）；Steam 中文指南：https://steamcommunity.com/sharedfiles/filedetails/?id=3866391486 ；英文指南：https://steamcommunity.com/sharedfiles/filedetails/?id=3866420507 ；中文讨论帖：https://steamcommunity.com/app/246620/discussions/0/694282118369383814/ ；英文讨论帖：https://steamcommunity.com/app/246620/discussions/0/694282118369383702/ 。下面的步骤留作以后更新版本时参考。
+
 ## 文件夹里有什么
 
 - `README.md` / `README.zh-CN.md` —— GitHub 仓库首页（英 / 中）
