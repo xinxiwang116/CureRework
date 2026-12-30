@@ -1,0 +1,35 @@
+Cure Mode Rework v0.10.1 — installation / 安装说明
+======================================================
+
+QUICK START (bundle includes BepInEx 5.4.23.6 x64):
+  1. Close the game.
+  2. Extract ALL files from this zip directly into your Plague Inc: Evolved folder
+     (the folder that contains PlagueIncEvolved.exe):
+       ...\Steam\steamapps\common\PlagueInc\
+  3. Start the game and open Cure Mode.
+  4. Check BepInEx\LogOutput.log — it should contain:
+       [Info   :Cure Mode Rework] CureRework 0.10.1 loading ...
+       [Info   :Cure Mode Rework] Harmony PatchAll OK
+
+IF YOU ALREADY USE BEPINEX 5.4.x x64:
+  Use the plugin-only zip: copy BepInEx\plugins\CureRework\CureRework.dll
+  into your own BepInEx\plugins\CureRework\ folder.
+
+UNINSTALL:
+  - Mod only: delete BepInEx\plugins\CureRework\
+  - Everything: delete BepInEx\, winhttp.dll, doorstop_config.ini,
+    .doorstop_version and changelog.txt from the game folder.
+
+注意：请确认是 Steam 版 64 位 Plague Inc: Evolved；不支持多人。
+
+--- 中文 ---
+  1. 关闭游戏。
+  2. 把这个 zip 里的全部文件直接解压到游戏目录（有 PlagueIncEvolved.exe 的文件夹）：
+       ...\Steam\steamapps\common\PlagueInc\
+  3. 启动游戏，进入解药模式。
+  4. 看 BepInEx\LogOutput.log 是否出现 "CureRework 0.10.1 loading" 和 "Harmony PatchAll OK"。
+
+  已装 BepInEx 的玩家：用 plugin-only zip，只把 BepInEx\plugins\CureRework\CureRework.dll
+  复制到自己的 BepInEx\plugins\CureRework\ 即可。
+  卸载：删 BepInEx\plugins\CureRework\；要全删就删 BepInEx\、winhttp.dll、
+  doorstop_config.ini、.doorstop_version、changelog.txt。
